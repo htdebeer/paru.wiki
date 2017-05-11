@@ -19,7 +19,7 @@ Paru::Filter.run do
     if rule.has_parent? then
       rule.parent.delete rule
     else
-      rule.outerMarkdown = ""
+      rule.outer_markdown = ""
     end
   end
 end
