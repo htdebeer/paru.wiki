@@ -10,7 +10,7 @@ how can you delete that line with a Paru filter? And what about a line as child 
 
 The following filter will do the trick:
 
-```
+```ruby
 #!/usr/bin/env ruby
 require "paru/filter"
 
